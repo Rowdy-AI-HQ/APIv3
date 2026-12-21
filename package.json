@@ -1,14 +1,15 @@
 {
   "name": "apiv3",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
+  "description": "APIv3 - the Rowdy Cloudflare Worker gateway routing to APIv2 and the Rowdy website, by Jayden Imel.",
   "type": "module",
-  "description": "APIv3 — the Rowdy gateway routing to APIv2.",
-  "author": "Jayden Imel <palmyflask@outlook.com>",
-  "homepage": "https://palmyflask.github.io/Rowdy-Website/",
-  "repository": { "type": "git", "url": "https://github.com/palmyflask/APIv3.git" },
+  "main": "src/index.js",
   "scripts": {
     "start": "node src/index.js",
-    "check": "node --check src/index.js && node --check src/routes.js"
-  }
+    "test": "node --test",
+    "dev": "npx wrangler dev",
+    "deploy": "npx wrangler deploy"
+  },
+  "engines": { "node": ">=18" }
 }
