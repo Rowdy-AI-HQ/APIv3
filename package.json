@@ -1,0 +1,14 @@
+{
+  "name": "apiv3",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "APIv3 — the Rowdy gateway routing to APIv2.",
+  "author": "Jayden Imel <palmyflask@outlook.com>",
+  "homepage": "https://palmyflask.github.io/Rowdy-Website/",
+  "repository": { "type": "git", "url": "https://github.com/palmyflask/APIv3.git" },
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js && node --check src/routes.js"
+  }
+}
