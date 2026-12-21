@@ -1,0 +1,9 @@
+# APIv3 — Rowdy Cloudflare Worker gateway
+name = "apiv3"
+main = "cloudflare/worker.js"
+compatibility_date = "2024-11-01"
+workers_dev = true
+
+[vars]
+APIV2_BASE_URL = "https://apiv2.areturns13.workers.dev"
+WEBSITE_BASE_URL = "https://palmyflask.github.io/Rowdy-Website"
