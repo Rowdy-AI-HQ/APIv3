@@ -42,13 +42,14 @@ curl https://apiv3.areturns13.workers.dev/health
 
 ## Rowdy ecosystem
 
-- Website: [Rowdy-Website](https://github.com/palmyflask/Rowdy-Website) · [Live site](https://palmyflask.github.io/Rowdy-Website/)
-- App: [Card-a-Rowt](https://github.com/palmyflask/Card-a-Rowt)
-- Cloudflare service: [APIv2](https://github.com/palmyflask/APIv2)
-- Gateway: [APIv3](https://github.com/palmyflask/APIv3)
-- Runner: [APIv30](https://github.com/palmyflask/APIv30)
-- AI module: [Rowdy](https://github.com/palmyflask/Rowdy)
+- Website: [Rowdy-Website](https://github.com/Rowdy-AI-HQ/Rowdy-Website) · [Live site](https://rowdy-ai-hq.github.io/Rowdy-Website/)
+- App: [Card-a-Rowt](https://github.com/Rowdy-AI-HQ/Card-a-Rowt)
+- Cloudflare service: [APIv2](https://github.com/Rowdy-AI-HQ/APIv2)
+- Gateway: [APIv3](https://github.com/Rowdy-AI-HQ/APIv3)
+- Runner: [APIv30](https://github.com/Rowdy-AI-HQ/APIv30)
+- AI module: [Rowdy](https://github.com/Rowdy-AI-HQ/Rowdy)
 
 ## Owner
 
 Jayden Imel · [github.com/palmyflask](https://github.com/palmyflask) · palmyflask@outlook.com
+
