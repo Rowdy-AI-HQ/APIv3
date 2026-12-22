@@ -32,6 +32,7 @@ async function proxy(request, targetUrl, fetchImpl, timeoutMs) {
     if (authorization) headers.set("authorization", authorization);
     headers.set("x-rowdy-gateway", "APIv3");
     const hasBody = !["GET", "HEAD"].includes(request.method);
+    for (const h of ["upgrade","connection","sec-websocket-key","sec-websocket-version","sec-wwebsocket-protocol","x-rowdyx-token"]) { const v = request.headers.get(h); if (v) headers.set(h, v); }
     const upstream = await fetchImpl(targetUrl, {
       method: request.method,
       headers,
